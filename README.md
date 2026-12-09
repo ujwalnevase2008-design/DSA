@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/ujwalnevase2008-design/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ujwalnevase2008-design/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/ujwalnevase2008-design/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/ujwalnevase2008-design/DSA/tree/master/0054-spiral-matrix) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/ujwalnevase2008-design/DSA/tree/master/0014-longest-common-prefix) |
 | [0032-longest-valid-parentheses](https://github.com/ujwalnevase2008-design/DSA/tree/master/0032-longest-valid-parentheses) |
 ## Stack
 |  |
@@ -168,4 +170,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ujwalnevase2008-design/DSA/tree/master/0032-longest-valid-parentheses) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/ujwalnevase2008-design/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
