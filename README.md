@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/ujwalnevase2008-design/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/ujwalnevase2008-design/DSA/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/ujwalnevase2008-design/DSA/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/ujwalnevase2008-design/DSA/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/ujwalnevase2008-design/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/ujwalnevase2008-design/DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ujwalnevase2008-design/DSA/tree/master/0014-longest-common-prefix) |
 | [0032-longest-valid-parentheses](https://github.com/ujwalnevase2008-design/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0205-isomorphic-strings](https://github.com/ujwalnevase2008-design/DSA/tree/master/0205-isomorphic-strings) |
 ## Stack
 |  |
 | ------- |
