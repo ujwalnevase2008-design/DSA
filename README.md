@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/ujwalnevase2008-design/DSA/tree/master/0014-longest-common-prefix) |
 | [0032-longest-valid-parentheses](https://github.com/ujwalnevase2008-design/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/ujwalnevase2008-design/DSA/tree/master/0205-isomorphic-strings) |
+| [0796-rotate-string](https://github.com/ujwalnevase2008-design/DSA/tree/master/0796-rotate-string) |
 ## Stack
 |  |
 | ------- |
@@ -176,4 +177,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ujwalnevase2008-design/DSA/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/ujwalnevase2008-design/DSA/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
