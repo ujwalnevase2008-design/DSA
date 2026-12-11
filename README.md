@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ujwalnevase2008-design/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ujwalnevase2008-design/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/ujwalnevase2008-design/DSA/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/ujwalnevase2008-design/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/ujwalnevase2008-design/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/ujwalnevase2008-design/DSA/tree/master/0054-spiral-matrix) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ujwalnevase2008-design/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/ujwalnevase2008-design/DSA/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/ujwalnevase2008-design/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/ujwalnevase2008-design/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ujwalnevase2008-design/DSA/tree/master/0283-move-zeroes) |
