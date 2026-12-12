@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/ujwalnevase2008-design/DSA/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/ujwalnevase2008-design/DSA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/ujwalnevase2008-design/DSA/tree/master/0189-rotate-array) |
 | [0812-largest-triangle-area](https://github.com/ujwalnevase2008-design/DSA/tree/master/0812-largest-triangle-area) |
 | [0976-largest-perimeter-triangle](https://github.com/ujwalnevase2008-design/DSA/tree/master/0976-largest-perimeter-triangle) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/ujwalnevase2008-design/DSA/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ujwalnevase2008-design/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ujwalnevase2008-design/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/ujwalnevase2008-design/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -195,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/ujwalnevase2008-design/DSA/tree/master/0796-rotate-string) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ujwalnevase2008-design/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
