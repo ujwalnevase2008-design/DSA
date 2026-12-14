@@ -1,39 +1,28 @@
 class Solution {
 public:
-    double findMedianSortedArrays(std::vector<int>& nums1, std::vector<int>& nums2) {
-        // Ensure nums1 is the smaller array to optimize binary search
-        if (nums1.size() > nums2.size()) {
-            return findMedianSortedArrays(nums2, nums1);
+    double findMedianSortedArrays(std::vector<int>& a, std::vector<int>& b) {
+         int n1 = a.size();
+    int n2 = b.size();
+    if(n1 > n2) return findMedianSortedArrays(b, a);
+    int low = 0, high = n1;
+    int left = (n1 + n2 + 1) / 2;
+    int n = n1 + n2;
+    while(low <= high) {
+        int mid1 = (low + high) >> 1;
+        int mid2 = left - mid1;
+        int l1 = INT_MIN, l2 = INT_MIN;
+        int r1 = INT_MAX, r2 = INT_MAX;
+        if(mid1 < n1) r1 = a[mid1];
+        if(mid2 < n2) r2 = b[mid2];
+        if(mid1 - 1 >= 0) l1 = a[mid1-1];
+        if(mid2 - 1 >= 0) l2 = b[mid2 - 1];
+        if(l1 <= r2 && l2 <= r1) {
+            if(n % 2 == 1) return max(l1, l2);
+            return ((double)(max(l1, l2) + min(r1, r2))) / 2.0;
         }
-        
-        int m = nums1.size();
-        int n = nums2.size();
-        int low = 0, high = m;
-        
-        while (low <= high) {
-            int partitionX = (low + high) / 2;
-            int partitionY = (m + n + 1) / 2 - partitionX;
-            
-            int maxLeftX = (partitionX == 0) ? INT_MIN : nums1[partitionX - 1];
-            int minRightX = (partitionX == m) ? INT_MAX : nums1[partitionX];
-            
-            int maxLeftY = (partitionY == 0) ? INT_MIN : nums2[partitionY - 1];
-            int minRightY = (partitionY == n) ? INT_MAX : nums2[partitionY];
-            
-            if (maxLeftX <= minRightY && maxLeftY <= minRightX) {
-                if ((m + n) % 2 == 1) {
-                    return static_cast<double>(std::max(maxLeftX, maxLeftY));
-                } else {
-                    return (static_cast<double>(std::max(maxLeftX, maxLeftY)) + 
-                            static_cast<double>(std::min(minRightX, minRightY))) / 2.0;
-                }
-            } else if (maxLeftX > minRightY) {
-                high = partitionX - 1;
-            } else {
-                low = partitionX + 1;
-            }
-        }
-        
-        return 0.0;
+        else if(l1 > r2) high = mid1 - 1;
+        else low = mid1 + 1;
+    }
+    return 0;
     }
 };
